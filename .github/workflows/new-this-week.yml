@@ -1,0 +1,29 @@
+name: New this week
+
+# Daily snapshot of what the streaming apps have in India; the list itself changes on Fridays.
+on:
+  schedule:
+    - cron: '47 0 * * *'   # 06:17 in India
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: new-this-week
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/new_this_week.py
+        env:
+          TMDB_KEY: ${{ secrets.TMDB_KEY }}
+          WATCHMODE_KEY: ${{ secrets.WATCHMODE_KEY }}
+      - name: Save
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add feed
+          git diff --cached --quiet || (git commit -m "Update new-this-week feed" && git pull --rebase && git push)
