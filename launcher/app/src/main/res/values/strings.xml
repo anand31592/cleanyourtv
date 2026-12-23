@@ -46,4 +46,28 @@
     <string name="card_state_new">New</string>
     <string name="card_state_new_key">New key</string>
     <string name="card_state_new_label">New name</string>
+    <string name="sleep_timer_name" translatable="false">Sleep timer</string>
+    <string name="sleep_timer_description" translatable="false">Switches the TV off when the timer in the power menu ends. It does not read the screen.</string>
+    <string name="sleep_timer_set" translatable="false">TV will switch off in %1$d minutes</string>
+    <string name="sleep_timer_off" translatable="false">Sleep timer off</string>
+    <string name="sleep_timer_warning" translatable="false">TV will switch off in 1 minute. Hold the power button to change the timer.</string>
+    <string name="sleep_timer_failed" translatable="false">The sleep timer ended, but the TV could not be switched off.</string>
+    <string name="sleep_timer_left" translatable="false">%1$d min</string>
+    <string name="weekly_feed" translatable="false">https://raw.githubusercontent.com/anand31592/cleanyourtv/main/feed/new-this-week.json</string>
+    <string name="weekly_title" translatable="false">New this week</string>
+    <string name="weekly_all_apps" translatable="false">All apps</string>
+    <string name="weekly_languages" translatable="false">Languages</string>
+    <string name="weekly_languages_count" translatable="false">Languages: %1$d</string>
+    <string name="weekly_add_more" translatable="false">Add more</string>
+    <string name="weekly_loading" translatable="false">Loading this week\'s list…</string>
+    <string name="weekly_failed" translatable="false">Couldn\'t load the list. Check the TV\'s internet connection, then open this page again.</string>
+    <string name="weekly_none" translatable="false">Nothing new for this choice this week.</string>
+    <string name="weekly_movie" translatable="false">%1$s movie</string>
+    <string name="weekly_series" translatable="false">%1$s series</string>
+    <string name="weekly_no_description" translatable="false">No description available.</string>
+    <string name="weekly_watch" translatable="false">Watch now on %1$s</string>
+    <string name="weekly_open_app" translatable="false">Open %1$s</string>
+    <string name="weekly_trailer" translatable="false">Play trailer</string>
+    <string name="weekly_find_trailer" translatable="false">Find trailer on YouTube</string>
+    <string name="weekly_credit" translatable="false">Streaming data by JustWatch and Watchmode. This product uses the TMDB API but is not endorsed or certified by TMDB.</string>
 </resources>

@@ -209,6 +209,16 @@
         </FrameLayout>
     </LinearLayout>
 
+    <!-- Opens the week's arrivals; positioned beside the focused app's name in code. -->
+    <TextView
+        android:id="@+id/btnWeekly"
+        style="@style/TopButton"
+        android:layout_gravity="end"
+        android:layout_marginEnd="56dp"
+        android:text="@string/weekly_title"
+        android:drawableStart="@drawable/ic_weekly"
+        android:visibility="invisible" />
+
     <!-- The single floating glass highlight that springs between tiles. -->
     <com.gathin.tvhome.GlassView
         android:id="@+id/glass"

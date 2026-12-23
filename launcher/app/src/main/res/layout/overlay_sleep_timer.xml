@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Small countdown shown over every app while a sleep timer runs; see SleepTimerService. -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="28dp"
+    android:background="@drawable/sleep_timer_bg"
+    android:drawableStart="@drawable/ic_sleep_timer"
+    android:drawablePadding="6dp"
+    android:fontFamily="@font/outfit"
+    android:gravity="center_vertical"
+    android:importantForAccessibility="no"
+    android:paddingStart="9dp"
+    android:paddingEnd="11dp"
+    android:textColor="#FFFFFFFF"
+    android:textSize="13sp" />

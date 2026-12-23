@@ -8,3 +8,9 @@ launcher/local.properties
 # your own TV's dumps (serial, android_id, device names) stay local
 backup/
 .DS_Store
+
+# Java, Android SDK and Gradle for building on this PC
+local-build-tools/
+
+# Private TMDB and Watchmode keys
+keys.txt
