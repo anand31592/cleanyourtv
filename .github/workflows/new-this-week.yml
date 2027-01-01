@@ -1,6 +1,6 @@
 name: New this week
 
-# Daily snapshot of what the streaming apps have in India; the list itself changes on Fridays.
+# Rebuilds the list of the last 14 days' arrivals in India every day.
 on:
   schedule:
     - cron: '47 0 * * *'   # 06:17 in India

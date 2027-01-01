@@ -6,8 +6,7 @@ the previous run, so a title's first appearance is its arrival date. Watchmode a
 opens the title inside its app. Keys come from TMDB_KEY / WATCHMODE_KEY, or from keys.txt (gitignored).
 
   python tools/new_this_week.py --check   coverage report, writes nothing
-  python tools/new_this_week.py           updates feed/state.json; on Fridays (India) also feed/new-this-week.json
-  python tools/new_this_week.py --publish  updates both now
+  python tools/new_this_week.py           updates feed/state.json and feed/new-this-week.json
 """
 import argparse, datetime as dt, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -24,7 +23,7 @@ APPS = {
     "hotstar": ("JioHotstar", {"jiohotstar", "hotstar", "disneyplushotstar"}, {"jiohotstar", "hotstar", "disneyhotstar", "disneyplushotstar"}),
     "zee5": ("ZEE5", {"zee5"}, {"zee5"}),
 }
-DAYS = 7            # length of the list
+DAYS = 14           # length of the list
 LOOKBACK = 540      # only titles released in the last 18 months count as new arrivals
 MAX_ITEMS = 60
 
@@ -94,7 +93,7 @@ def provider_ids(api, kind):
 def catalogue(api, today, returning=False):
     """{key: {"app", "kind", "id", "date", "pop", "lang"}} for every recent title in the four apps.
 
-    returning=True instead lists series, however old, with an episode in the last week."""
+    returning=True instead lists series, however old, with an episode in the last DAYS days."""
     out = {}
     for kind, field in [("tv", "air_date")] if returning else [("movie", "primary_release_date"), ("tv", "first_air_date")]:
         date_key = "release_date" if kind == "movie" else "first_air_date"
@@ -139,7 +138,7 @@ def arrivals(state, cat, today):
 
 
 def new_seasons(api, cat, today):
-    """Returning series: an older show whose latest season started this week. Checks the 60 most popular."""
+    """Returning series: an older show whose latest season started in the last DAYS days. Checks the 60 most popular."""
     start, out = (today - dt.timedelta(DAYS - 1)).isoformat(), {}
     shows = sorted((t["pop"], t["id"]) for t in cat.values() if t["kind"] == "tv" and t["date"] < start)
     for show in list(dict.fromkeys(i for _, i in reversed(shows)))[:60]:
@@ -224,7 +223,6 @@ def check(api, today):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
-    ap.add_argument("--publish", action="store_true")
     a = ap.parse_args()
     api = Api(load_keys())
     today = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=5, minutes=30)).date()   # India
@@ -237,12 +235,6 @@ def main():
         state = read("state.json")
         save = lambda: (feed / "state.json").write_text(json.dumps(state, separators=(",", ":"), sort_keys=True), encoding="utf-8")
         old = read("new-this-week.json")
-        late = old.get("updated", "") < (today - dt.timedelta((today.weekday() - 4) % 7)).isoformat()   # Friday's run was missed
-        if not (a.publish or late):
-            update_state(state, catalogue(api, today), today)
-            save()
-            print("Snapshot saved; the list changes on Friday")
-            return
         out = build(api, state, today, old.get("items", []))
         save()
         (feed / "new-this-week.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")

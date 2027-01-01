@@ -41,7 +41,9 @@ class T(unittest.TestCase):
         api.movies.append((3, "2026-10-10", "ta"))                                                  # cinema film reaches Netflix
         second = n.build(api, state, TODAY + dt.timedelta(1), first["items"])
         self.assertEqual(next(i for i in second["items"] if i["id"] == "movie:3:netflix")["date"], "2026-12-26")
-        later = n.build(api, state, TODAY + dt.timedelta(9), second["items"])
+        last_day = n.build(api, state, TODAY + dt.timedelta(14), second["items"])
+        self.assertEqual([i["id"] for i in last_day["items"]], ["movie:3:netflix"])                 # kept for 14 days
+        later = n.build(api, state, TODAY + dt.timedelta(15), second["items"])
         self.assertEqual(later["items"], [])
 
     def test_link_cache_saves_credits(self):
