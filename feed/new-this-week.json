@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01",
- "from": "2026-12-19",
- "to": "2027-01-01",
+ "updated": "2027-01-02",
+ "from": "2026-12-20",
+ "to": "2027-01-02",
  "apps": {
   "netflix": "Netflix",
   "prime": "Prime Video",
@@ -20,6 +20,111 @@
   "ko": "Korean"
  },
  "items": [
+  {
+   "id": "movie:1713050:netflix",
+   "title": "Alias Rukmini",
+   "app": "netflix",
+   "lang": "te",
+   "type": "movie",
+   "season": 0,
+   "date": "2027-01-02",
+   "minutes": 140,
+   "episodes": 0,
+   "about": "Krishna writes edgy and raunchy books under his wife Rukmini's name as a pseudonym, concealing his identity as the true author behind the provocative novels.",
+   "poster": "/eFTRw95lgDGbf5nUvcCUamXhkRI.jpg",
+   "trailer": "Kx_3tXFLziI",
+   "url": "https://www.netflix.com/title/83330932"
+  },
+  {
+   "id": "movie:1607127:netflix",
+   "title": "One Last Shot",
+   "app": "netflix",
+   "lang": "en",
+   "type": "movie",
+   "season": 0,
+   "date": "2027-01-02",
+   "minutes": 98,
+   "episodes": 0,
+   "about": "Navy Seal Jake Harris must stop a team of mercenaries, led by his disillusioned former comrade, from disabling the US missile defense network.",
+   "poster": "/wL1RU5mdM3P0wwXLPdVAqwhdJpm.jpg",
+   "trailer": "8PAy3i9uU0A",
+   "url": ""
+  },
+  {
+   "id": "movie:1607127:zee5",
+   "title": "One Last Shot",
+   "app": "zee5",
+   "lang": "en",
+   "type": "movie",
+   "season": 0,
+   "date": "2027-01-02",
+   "minutes": 98,
+   "episodes": 0,
+   "about": "Navy Seal Jake Harris must stop a team of mercenaries, led by his disillusioned former comrade, from disabling the US missile defense network.",
+   "poster": "/wL1RU5mdM3P0wwXLPdVAqwhdJpm.jpg",
+   "trailer": "8PAy3i9uU0A",
+   "url": ""
+  },
+  {
+   "id": "movie:1596658:zee5",
+   "title": "Hello Kadhal",
+   "app": "zee5",
+   "lang": "ta",
+   "type": "movie",
+   "season": 0,
+   "date": "2027-01-02",
+   "minutes": 128,
+   "episodes": 0,
+   "about": "Three strangers Jayanthan, Veena, and Shruthi cross paths in unexpected ways, setting  off a heartwarming journey filled with laughter, emotions, and surprising connections. As their  lives intertwine, they discover the beauty of human relationships and the power of  understanding, leading to a fresh perspective on life, love, and the bonds that bring people  together.",
+   "poster": "/jxUi4nDuWq8qz49B3D1rxU9AvRm.jpg",
+   "trailer": "w_xelqOAdRk",
+   "url": ""
+  },
+  {
+   "id": "movie:1497128:prime",
+   "title": "Blockhead",
+   "app": "prime",
+   "lang": "en",
+   "type": "movie",
+   "season": 0,
+   "date": "2027-01-02",
+   "minutes": 82,
+   "episodes": 0,
+   "about": "A failing and desperate novelist finds his muse in a drunk, psychotic decorator who sends his life into chaos and murder - but, just possibly, genius.",
+   "poster": "/8iLtITwcKNrZ3CiVqw2A0JZIYdF.jpg",
+   "trailer": "1HCYaBTDfZg",
+   "url": ""
+  },
+  {
+   "id": "tv:345259:prime",
+   "title": "Holey Moley",
+   "app": "prime",
+   "lang": "en",
+   "type": "tv",
+   "season": 0,
+   "date": "2027-01-02",
+   "minutes": 0,
+   "episodes": 4,
+   "about": "Bringing together the UK’s most passionate crazy golfers - from top class professionals to keen amateurs - who are fearless everyday thrill-seekers, the series delivers skill, scale and Ant & Dec’s trademark comedy mischief in equal measure. Expect big swings, bigger laughs and unmissable family entertainment.",
+   "poster": "/3rJktfR0p1uRp5mEUiiCtPn6HL0.jpg",
+   "trailer": "_Z1LeyNVAww",
+   "url": ""
+  },
+  {
+   "id": "movie:1766110:prime",
+   "title": "Pulavar",
+   "app": "prime",
+   "lang": "ta",
+   "type": "movie",
+   "season": 0,
+   "date": "2027-01-02",
+   "minutes": 119,
+   "episodes": 0,
+   "about": "A unique retired police officer uses storytelling and his understanding of the human mind to uncover the truth behind crimes committed by criminals who refuse to confess, even after facing beatings and threats.",
+   "poster": "/edJ2kfUOLjzR7XscgyLtIRoUSpP.jpg",
+   "trailer": "",
+   "url": ""
+  },
   {
    "id": "movie:1797334:hotstar",
    "title": "Cardboard Wars | Zach King",
@@ -149,7 +254,7 @@
    "season": 2,
    "date": "2026-12-30",
    "minutes": 0,
-   "episodes": 8,
+   "episodes": 14,
    "about": "Six golden singles learn the new rules of modern romance as they set out to find love and rediscover themselves in this heartfelt reality series.",
    "poster": "/9wHrltQGEqaKObKTX5FfOMYzoIJ.jpg",
    "trailer": "PutwAZwHIk8",
@@ -229,21 +334,6 @@
    "poster": "/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
    "trailer": "5wUzpKCAD6k",
    "url": "https://www.hotstar.com/in/1271738854"
-  },
-  {
-   "id": "movie:1883281:hotstar",
-   "title": "Harry Potter and the Philosopher's Stone Yule Log",
-   "app": "hotstar",
-   "lang": "en",
-   "type": "movie",
-   "season": 0,
-   "date": "2026-12-28",
-   "minutes": 61,
-   "episodes": 0,
-   "about": "Warm up by the Gryffindor fireplace, with sound designed to make you feel like you are there.",
-   "poster": "/2TUD3azMHnSPj6c7rmUqEpIkwTB.jpg",
-   "trailer": "",
-   "url": ""
   },
   {
    "id": "movie:1843733:netflix",
@@ -471,21 +561,6 @@
    "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e3c750ef-3786-41b0-864c-cb49c377cd7d"
   },
   {
-   "id": "movie:1805816:prime",
-   "title": "Lambodhara 2.0",
-   "app": "prime",
-   "lang": "kn",
-   "type": "movie",
-   "season": 0,
-   "date": "2026-12-26",
-   "minutes": 137,
-   "episodes": 0,
-   "about": "A young man is drawn into a revolutionary AI-powered game that promises true happiness, only to discover it is a hidden system designed to study and control human emotion.",
-   "poster": "/2Ez13KUWfiaAQ4UFLglaj75GSlI.jpg",
-   "trailer": "",
-   "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b701de89-e997-4358-98bd-71f7536271fb"
-  },
-  {
    "id": "tv:337062:zee5",
    "title": "Panthadikkaam",
    "app": "zee5",
@@ -499,6 +574,21 @@
    "poster": "/kMopd84DM1nAW8beYMKMie9bL6U.jpg",
    "trailer": "jv7jE8b_dPU",
    "url": ""
+  },
+  {
+   "id": "movie:1805816:prime",
+   "title": "Lambodhara 2.0",
+   "app": "prime",
+   "lang": "kn",
+   "type": "movie",
+   "season": 0,
+   "date": "2026-12-26",
+   "minutes": 137,
+   "episodes": 0,
+   "about": "A young man is drawn into a revolutionary AI-powered game that promises true happiness, only to discover it is a hidden system designed to study and control human emotion.",
+   "poster": "/2Ez13KUWfiaAQ4UFLglaj75GSlI.jpg",
+   "trailer": "",
+   "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b701de89-e997-4358-98bd-71f7536271fb"
   },
   {
    "id": "movie:1457866:netflix",
@@ -829,21 +919,6 @@
    "poster": "/6R2yp5gnbyDBHoMChjTG5Uli5fC.jpg",
    "trailer": "d2-J6NqVY08",
    "url": "https://www.hotstar.com/in/1271448472"
-  },
-  {
-   "id": "tv:205683:hotstar",
-   "title": "Chibiverse",
-   "app": "hotstar",
-   "lang": "en",
-   "type": "tv",
-   "season": 5,
-   "date": "2026-12-19",
-   "minutes": 0,
-   "episodes": 32,
-   "about": "Join your fan-favorite Disney Branded Television characters as they host a showcase to celebrate their wild Chibi Tiny Tales adventures, including Phineas and Ferb, Cricket Green, Anne Boonchuy, Molly McGee, Penny Proud and more.",
-   "poster": "/n7yxY2PuaoqGURpQEApaCfclE6s.jpg",
-   "trailer": "",
-   "url": "https://www.hotstar.com/in/1271638941"
   }
  ]
 }
